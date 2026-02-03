@@ -1,0 +1,7 @@
+{
+  "name": "Smart Finance Tracker",
+  "description": "An AI-powered personal finance dashboard with receipt scanning and predictive budget analytics using Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
